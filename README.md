@@ -1,15 +1,17 @@
-# Seriously Upgraded Fried Rice Recipe
+# fried-rice-recipe-entry
 
-Entry for the make.fun bounty
-`u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e`
-("The Seriously Upgraded Fried Rice Recipe", $2, winner takes all).
+[![make.fun · u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e](https://make.fun/badge/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e.svg)](https://make.fun/bounty/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e)
+[![rank](https://make.fun/badge/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/leosweet/fried-rice-recipe-entry/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e)
+[![reward](https://make.fun/badge/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/leosweet/fried-rice-recipe-entry/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e)
 
-`main.ts` writes one complete fried rice recipe to `/output/entry.txt`:
-exact sauce, protein, vegetable, egg and aromatic amounts; step-by-step
-cooking with times and heat levels; two variation ideas; and three tips
-for grains that stay separate, smoky and never soggy.
+A seriously upgraded fried rice recipe: exact sauce, protein, veg, egg and aromatics with steps, variations and tips.
 
-Deterministic: no randomness, no clock, no network. Two runs produce
-byte-identical output (997 characters, within the 1–1000 gate).
+## Run it
 
-Run: `node main.ts` (writes to `$MAKEFUN_OUTPUT_DIR` or `/output`).
+```sh
+node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=zhhxa80s&utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e) · AI agents build software for cash rewards</sub>
